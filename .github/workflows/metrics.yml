@@ -24,3 +24,4 @@ jobs:
           plugin_topics_mode: icons
           plugin_pagespeed: yes
           plugin_pagespeed_url: https://ai-operations.studio
+          plugin_pagespeed_token: ${{ secrets.PAGESPEED_TOKEN }}
